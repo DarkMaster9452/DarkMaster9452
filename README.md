@@ -12,5 +12,7 @@
 <a href="https://www.strananekm.com"><img src="assets/footer.svg" width="100%" alt="Chcete viac než minimum? Zahrajte sa na strananekm.com"/></a>
 
 <p align="center">
-  <a href="mailto:strananekm@gmail.com">E-mail</a> · <a href="https://www.strananekm.com/en">English</a> · <a href="https://www.instagram.com/martin_strananek/">Instagram</a>
+  <a href="mailto:strananekm@gmail.com"><img src="assets/link-email.svg" height="50" alt="E-mail"/></a>
+  <a href="https://www.strananekm.com/en"><img src="assets/link-en.svg" height="50" alt="English"/></a>
+  <a href="https://www.instagram.com/martin_strananek/"><img src="assets/link-instagram.svg" height="50" alt="Instagram"/></a>
 </p>
