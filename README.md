@@ -1,22 +1,44 @@
-<img src="assets/header.svg" width="100%" alt="Hi, my name is Martin Straňanek — frontend & full-stack developer from Slovakia"/>
+<div align="center">
 
-<br/>
+# MS. ahoj :)
 
-I'm a freelance developer from Rajec, Slovakia. I build custom websites and systems for sports clubs, restaurants and small businesses — from the first wireframe to the final deploy. I care about things that look expensive, load fast and don't break.
+### Martin Straňanek
 
-<br/>
+**Weby, ktoré fungujú aj vyzerajú.**
 
-<img src="assets/stack.svg" width="100%" alt="Stack: TypeScript, JavaScript, Python, PHP, React, Next.js, Tailwind CSS, Framer Motion, Node.js, Express, NextAuth.js, Stripe, PostgreSQL, Neon, Prisma, Git, Vercel, Figma, ESP32"/>
+Frontend & full-stack developer · Žilina, Slovensko
 
-<br/>
+[strananekm.com](https://www.strananekm.com) · [English](https://www.strananekm.com/en) · [GridServis](https://gridservis.app)
 
-<a href="https://gridservis.app"><img src="assets/gridservis.svg" width="100%" alt="My own product: GridServis — software for running an auto repair shop"/></a>
+</div>
 
-<br/>
+---
 
-<p align="center">
-  Got a project in mind? Get in touch — I reply within 24 hours.<br/>
-  <a href="https://strananekm.com"><b>strananekm.com</b></a> &nbsp;·&nbsp; <a href="mailto:strananekm@gmail.com"><b>strananekm@gmail.com</b></a>
-</p>
+Ahoj, som Martin. Mám 18, študujem posledný ročník na SPŠ IT v Kysuckom Novom Meste
+a popri škole navrhujem a staviam weby aj vlastné produkty.
+Keď práve neprogramujem, som na lyžiach alebo niekde objavujem svet.
 
-<img src="assets/footer.svg" width="100%" alt=""/>
+### Čo som postavil
+
+- **[GridServis](https://gridservis.app)**: program, ktorý vedie celý autoservis, od zákazky po faktúru. Aj s webom, predajom cez Stripe a licenciami.
+- **[Pyro & Polomárik](https://github.com/DarkMaster9452/Pyro-pizzeria)**: objednávky pre dve pizzerie pod jednou značkou, so živou cenou, kupónmi a adminom.
+- **[OŠK Kamenná Poruba](https://oskkp.sk)**: web pre futbalový klub.
+- **[Summit Quest](https://github.com/DarkMaster9452/Travel-Notes)**: cestovateľské poznámky a výzvy.
+
+### Čím staviam
+
+TypeScript · React · Next.js · Tailwind · Framer Motion · Node.js · PostgreSQL (Neon) · Prisma · Stripe · Vercel · Figma · Python · ESP32
+
+---
+
+<div align="center">
+
+**Máte nápad na projekt? [Napíšte mi →](mailto:strananekm@gmail.com)**
+
+Celé portfólio, aj s mapou lietadiel a klikačkou: [strananekm.com](https://www.strananekm.com)
+
+[GitHub](https://github.com/DarkMaster9452) · [Instagram](https://www.instagram.com/martin_strananek/)
+
+Ručne navrhnuté a postavené na Slovensku.
+
+</div>
